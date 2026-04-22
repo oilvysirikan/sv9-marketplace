@@ -1,0 +1,5 @@
+name = "sv9-marketplace"
+pages_build_output_dir = "dist"
+
+[[env.production.vars]]
+VITE_API_URL = "https://sv9-router.silvercloud-6d5.workers.dev"
